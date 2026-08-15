@@ -1,0 +1,8 @@
+{
+  "category": "vision",
+  "name": "medical-xray-image-quality-checker",
+  "title": "Medical Xray Image Quality Checker",
+  "description": "Flags low-quality X-ray images before downstream analysis.",
+  "stack": "Python, OpenCV, scikit-learn, Gradio",
+  "kind": "python"
+}
